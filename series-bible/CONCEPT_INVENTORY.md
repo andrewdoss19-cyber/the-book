@@ -1,7 +1,8 @@
 # CONCEPT INVENTORY — "the squeeze"
 
-> **Live copy:** the Google Doc in the shared Eclipse Drive folder is where sorting happens.
-> This repo file is the snapshot of that Doc as created on 2026-08-20. If they diverge, the Doc wins.
+> **This repo file is canonical.** The Drive sync mirrors it into the shared Eclipse folder as a
+> Google Doc; tick the verdict boxes there. Doc edits are caught by the conflict guard and land in
+> _conflicts/ for a human merge back into this file.
 >
 > Built from a full read of all 138 Vol 1 chapters (manuscript/volume-001/ — the record),
 > the series-bible planning docs (intent only), and Draco's MASTER DEVELOPMENT ROADMAP
