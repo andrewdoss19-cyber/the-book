@@ -1,0 +1,36 @@
+# Sword Art Online — Research Dossier
+
+Compiled 19 August 2026. All claims sourced from live web research; every URL is listed in `sources.md` with a reliability grade. Contested or single-sourced facts are flagged inline rather than smoothed over.
+
+---
+
+## Index
+
+| File | Contents |
+|---|---|
+| `README.md` | This index plus the one-page executive summary |
+| `01-overview-and-publication.md` | What SAO is, Reki Kawahara, the 2002 web novel, Dengeki Bunko, abec, Yen Press, publication timeline |
+| `02-media-inventory.md` | Complete inventory: 29 light novel volumes with dates, 8 spin-off novel lines, 15+ manga, every anime season and film, 9 console games, board games, live-action status |
+| `03-story-and-worldbuilding.md` | Premise, the FullDive hardware generations, Fluctlights and the Soul Translator, Cardinal and The Seed, each world, arc-by-arc summaries, in-universe timeline |
+| `04-characters.md` | Kirito, Asuna, the Aincrad circle, ALO and GGO additions, the Underworld cast, every major antagonist, spin-off leads — with voice credits and arc relevance |
+| `05-themes-and-criticism.md` | What the series is actually about; the full case against (Fairy Dance, Kirito, female characters, pacing); the full case for; Kawahara's own concessions; where the argument actually sits |
+| `06-reception-and-sales.md` | Copies in print, Oricon, *Kono Light Novel ga Sugoi!* awards, MAL/ANN scores, box office for all three released films, game sales, bans |
+| `07-cultural-impact.md` | The web-novel pipeline, isekai influence (and what SAO did *not* do), predecessors and rivals, Palmer Luckey, fandom |
+| `08-status-2026.md` | Everything current: Vol. 29, *Integral Domain* (2028), *Echoes of Aincrad*, *Devils' Crest*, the stalled Netflix series, honest state-of-play assessment |
+| `sources.md` | Every URL used, grouped by topic, graded official / trade press / encyclopedic / fan wiki / commentary, plus known gaps |
+
+---
+
+## Executive summary
+
+**Sword Art Online** is a Japanese light novel series by **Reki Kawahara**, illustrated by **abec**, published by **ASCII Media Works / KADOKAWA** under the **Dengeki Bunko** imprint since **10 April 2009**, and licensed in English by **Yen Press**. It began life as a self-published **web novel posted from 2002 to 2008** under the pen name **Fumio Kunori** — Kawahara wrote it in 2001 for a contest he never entered because the manuscript ran too long. He reached print only after winning the 2008 Dengeki Novel Prize with *Accel World*. As of **April 2026 the main series runs to 29 volumes** (Vol. 29, *Unital Ring VIII*), alongside eight spin-off novel lines, 15-plus manga, seven anime series, three released films with a fourth dated for 2028, and nine console games.
+
+**The premise** everyone knows covers about a quarter of the first arc: in 2022, ten thousand players enter the first FullDive VR MMO on the **NerveGear** headset; the creator, **Akihiko Kayaba**, removes the logout button and rigs the hardware to kill anyone who dies in game. Roughly 4,000 die before Kazuto "Kirito" Kirigaya ends it. What the franchise is actually about across its full length is **machine personhood** — the counselling AI Yui, the self-correcting Cardinal System, Kayaba's uploaded consciousness, and above all the **Underworld** of *Alicization*, a simulation populated by artificial souls ("Fluctlights") grown from infancy who do not know they are artificial. That arc ends with one of them, **Alice**, given a body and public legal recognition. It is a more serious science fiction argument than the franchise's reputation admits.
+
+**The reputation problem is real and localized.** The **Fairy Dance** arc (novels 3-4, anime episodes 15-25) demotes Asuna from a genuine co-lead to a caged prisoner, stages a villain whose entire characterization is sexual predation, includes graphic assault imagery, and resolves by handing the protagonist administrator privileges. The criticism of it is correct and is not elitism. The generalization from it to the whole franchise is outdated: *Mother's Rosario* (novel 7) is widely regarded as excellent even by detractors, *Alicization* is the franchise's best work, *Gun Gale Online Alternative* is a well-received spin-off that barely features Kirito, and *Progressive* is a fourteen-year authorial effort to rebuild Asuna as Aincrad's co-protagonist. **Kawahara has publicly conceded most of the criticism** — regret over Asuna in 2013, an apology to voice actresses in 2018, and a January 2019 statement that "female characters should not be treated as trophies." The structural problem he has never fixed is Kirito, who remains the best fighter in every world he enters and whose strength is felt but never costly.
+
+**Commercially it is enormous and slowing.** **30 million light novel copies in print worldwide (2024, publisher figure)**; **over 10 million game units sold (March 2026, Bandai Namco)**; **#1 in *Kono Light Novel ga Sugoi!* in 2012 and 2013**, and voted **Light Novel of the Decade for the 2010s** with 1,728.95 points before being retired to the Hall of Fame in 2020. *Ordinal Scale* (2017) took **4.3 billion yen worldwide** per its distributor — Box Office Mojo's US$29.3M reflects only reporting territories, and the gap is coverage, not contradiction. Against that: **MyAnimeList popularity rank #7 with a quality rank near #3,500** and a score of 7.23, one of the widest such gaps on the platform.
+
+**As of August 2026 the franchise is living on scale rather than momentum.** No new TV anime has aired since **September 2020**; novel volumes now arrive every ~22 months; the PC game line has contracted sharply; and the **Netflix live-action series**, optioned by Skydance in 2016 and attached to Netflix in 2018, has produced no cast, date, or production start in eight years — treat it as stalled, not cancelled. What *is* happening: Volume 29 shipped in April 2026; a sixth *Alternative* spin-off (*Gambler's Honor*) launched in May; **Sword Art Online: Echoes of Aincrad** released 10 July 2026 to mixed reviews (Game8: 62/100) with the notable twist of letting players make an original character instead of playing Kirito; and on **6 July 2026** the long-teased original film project was finally revealed as **Sword Art Online -Integral Domain-**, a 2028 theatrical release set **after Alicization**, directed by **Shingo Adachi** at **A-1 Pictures** with **Psyde Kick Studio**, with Matsuoka and Tomatsu returning. There is **no confirmed third *Progressive* film** — that was speculation, and *Integral Domain* is what the 2022 teaser actually was. Separately, Kawahara's non-SAO series **Devils' Crest** premieres on **Prime Video, 6 November 2026**, animated by **Production I.G**.
+
+**The honest bottom line.** SAO's cultural importance exceeds its critical standing and the two are constantly confused. Three claims hold up without hedging: it legitimized the **web-novel-to-print pipeline** that now dominates Japanese light novel publishing; it converted **game-world isekai from a niche into the defining commercial genre of the 2010s**; and it set the visual and narrative grammar a decade of imitators used. One claim does not hold up: that it invented isekai or the trapped-in-a-game premise. **.hack** got there in 2002, and Kawahara himself rejects the pioneer label.
