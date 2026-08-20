@@ -1,0 +1,27 @@
+# Microsoft Word temporary and lock files
+~$*.docx
+*.tmp
+*.temp
+
+# Operating-system clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and local tooling
+.vscode/
+.idea/
+*.swp
+
+# Explicitly private/local material
+private/
+secrets/
+*.private.docx
+*.private.md
+
+# Render and export byproducts
+*.pdf
+*.png
+*.jpg
+!assets/**/*.png
+!assets/**/*.jpg
